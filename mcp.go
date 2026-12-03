@@ -230,7 +230,7 @@ func (a *Service) mcp() error {
 					if p.Client.Name != "" {
 						client = p.Client.Name
 					}
-					resp.Result = map[string]any{"protocolVersion": protocol, "capabilities": map[string]any{"tools": map[string]any{}}, "serverInfo": map[string]string{"name": "o-cmds", "version": version}}
+					resp.Result = map[string]any{"protocolVersion": protocol, "capabilities": map[string]any{"tools": map[string]any{}}, "serverInfo": map[string]string{"name": "o-cmds", "version": Version}}
 				case "ping":
 					resp.Result = map[string]any{}
 				case "tools/list":

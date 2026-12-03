@@ -95,7 +95,7 @@ func TestCLIAddListShowRunRerunJobs(t *testing.T) {
 	}
 
 	// --version
-	if out, err := invoke(t, s, "", "--version"); err != nil || !strings.Contains(out, "o-cmds "+version) {
+	if out, err := invoke(t, s, "", "--version"); err != nil || !strings.Contains(out, "o-cmds "+Version) {
 		t.Fatalf("--version: out=%q err=%v", out, err)
 	}
 }

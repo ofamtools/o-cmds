@@ -18,8 +18,6 @@ import (
 	"ofam.dev/ochazuke/config"
 )
 
-const version = "0.2.0"
-
 // Service is o-cmds' domain: the store, how runs are recorded, and the
 // settings that shape both. The CLI, the MCP server and the TUI share it.
 type Service struct {
