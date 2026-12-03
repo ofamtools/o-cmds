@@ -109,7 +109,7 @@ func newOdenApp(args []string, svc *Service, cfg Config, set *config.Settings, i
 
 	info := cli.AppInfo{
 		Name:     "o-cmds",
-		Version:  version,
+		Version:  Version,
 		Summary:  "Record, inspect, and run small shell scripts as tracked jobs",
 		HelpText: usage,
 		Modes:    func() []core.Mode { return modes },
@@ -125,7 +125,7 @@ func newOdenApp(args []string, svc *Service, cfg Config, set *config.Settings, i
 		Manifest: cmdsExtManifest(),
 		Capabilities: &oden.Capabilities{
 			Name:         "o-cmds",
-			Version:      version,
+			Version:      Version,
 			Summary:      "Record, inspect, and run small shell scripts as tracked jobs",
 			Capabilities: []string{"query", "catalog", "tui", "mcp"},
 		},

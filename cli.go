@@ -97,7 +97,7 @@ func buildManifest() extManifest {
 	}
 	return extManifest{
 		Name:    "o-cmds",
-		Version: version,
+		Version: Version,
 		Schemas: []extSchema{
 			{
 				Kind:           kindCommand,
